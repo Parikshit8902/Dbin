@@ -30,7 +30,7 @@
 #define MAX_CHUNK_SIZE 4096
 #define MAX_IP_LENGTH 16
 #define MAX_CMD_LENGTH 512
-#define MAX_NODES 10
+#define MAX_NODES 50
 #define MAX_FILENAME_LENGTH 256
 #define MAX_FILEPATH_LENGTH 512
 
@@ -349,7 +349,7 @@ void* listener_thread_func(void* arg)
 int main() 
 {
   printf("Running Normal User.\n");
-  char iptable_buffer[1024];
+  char iptable_buffer[2048];
   int ip_sock = socket(AF_INET, SOCK_DGRAM, 0);
   struct sockaddr_in listen_addr = { .sin_family = AF_INET, .sin_addr.s_addr = INADDR_ANY, .sin_port = htons(SU_IP_NU) };
   if (bind(ip_sock, (struct sockaddr*)&listen_addr, sizeof(listen_addr)) < 0) 
