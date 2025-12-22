@@ -29,7 +29,7 @@
 #define MAX_CHUNK_SIZE 4096
 #define MAX_IP_LENGTH 16
 #define MAX_CMD_LENGTH 512
-#define MAX_NODES 10
+#define MAX_NODES 50
 #define MAX_FILENAME_LENGTH 256
 #define MAX_FILEPATH_LENGTH 512
 
@@ -366,7 +366,7 @@ int main()
   G_NUM_NODES_IN_TABLE = num_normal_users + 2;
   char* self_ip = G_IP_TABLE[num_normal_users + 1];
     
-  char iptable_message[1024] = "IP Table:\n";
+  char iptable_message[2048] = "IP Table:\n";
   for (int i = 0; i < G_NUM_NODES_IN_TABLE; ++i) 
   {
     strncat(iptable_message, G_IP_TABLE[i], sizeof(iptable_message) - strlen(iptable_message) - 1);
