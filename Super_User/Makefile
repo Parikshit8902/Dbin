@@ -8,7 +8,7 @@ SRC = SU.c
 # Default target
 all: $(TARGET)
 
-# Linking the object file
+# Compiling and linking
 $(TARGET): $(SRC)
 	$(CC) $(CFLAGS) $(SRC) -o $(TARGET)
 
