@@ -9,12 +9,12 @@ SRC = CR.c
 # Default target
 all: $(TARGET)
 
-# Linking the object file, including necessary libraries
+# Compiling and linking, including necessary libraries
 $(TARGET): $(SRC)
 	$(CC) $(CFLAGS) $(SRC) -o $(TARGET) $(LDLIBS)
 
-# Cleaning up build artifacts
+# Cleaning up build artifacts (the repository database and stored files are kept)
 clean:
-	rm -f $(TARGET) *.db # Also removes the database file if desired
+	rm -f $(TARGET)
 
 .PHONY: all clean

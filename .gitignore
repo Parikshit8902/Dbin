@@ -17,3 +17,11 @@ Thumbs.db
 # Optional: Editor configuration directories
 .vscode/
 .idea/
+
+# Folders the programs create while running
+Central_Repository/cr_data_storage/
+Normal_User/nu_recv_from_su/
+Normal_User/nu_recv_from_nu/
+Normal_User/nu_downloads/
+Super_User/su_recv_from_nu/
+Super_User/su_downloads/

@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install dependencies
+        run: sudo apt-get update && sudo apt-get install -y build-essential libsqlite3-dev
+
+      - name: Build (warnings are errors)
+        run: |
+          for dir in Super_User Normal_User Central_Repository; do
+            make -C "$dir" CFLAGS="-Wall -Wextra -Werror -g -pthread"
+          done
+
+      - name: Check the shared code block is identical in all programs
+        run: bash tests/check_common.sh
+
+      - name: End-to-end test
+        run: bash tests/e2e.sh
