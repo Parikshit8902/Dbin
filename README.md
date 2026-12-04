@@ -1,7 +1,7 @@
 # Dbin: A secure, distributed, command-line-based file-sharing tool, made using C, for Linux.
 ---
 
-[![CI](https://github.com/Parikshit8902/Dbin/actions/workflows/ci.yml/badge.svg?branch=current)](https://github.com/Parikshit8902/Dbin/actions/workflows/ci.yml)
+[![CI](https://github.com/Parikshit8902/Dbin/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Parikshit8902/Dbin/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 Dbin provides a lightweight way for users on a local Linux network to share files directly or store them on a central server. Designed entirely in C, it features distinct user roles, IP-based access control with a per-session token, and verified file transfers using a hybrid UDP/TCP approach: UDP for small control messages, TCP for files and requests. The entire tool is command-line driven.
